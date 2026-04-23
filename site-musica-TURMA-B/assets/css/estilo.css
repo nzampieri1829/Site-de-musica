@@ -1,0 +1,235 @@
+@import url('https://fonts.googleapis.com/css2?family=Inter:ital,opsz,wght@0,14..32,100..900;1,14..32,100..900&display=swap');
+
+* {
+    margin: 0;
+    padding: 0;
+    border: 0;
+    text-decoration: none;
+    box-sizing: border-box;
+}
+
+/* VARIAVEIS NO CSS */
+:root {
+    --cor-de-fundo: #09090B;
+    --cor-principal: #F7B733;
+    --cor-secundaria: #FC4B1A;
+    --texto-principal: #F4F4F5;
+    --texto-secundario: #A1A1AA;
+    --cor-fundo-secundario: #18181B;
+}
+
+body {
+    background-color: var(--cor-de-fundo);
+    font-family: "Inter", sans-serif;
+}
+
+header {
+    height: 100px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding-left: 40px;
+    padding-right: 40px;
+}
+
+header h3 {
+    color: var(--texto-principal);
+    font-size: 1.5em;
+}
+
+nav a {
+    color: var(--texto-secundario);
+    font-weight: 500;
+}
+
+.btn {
+    background-color: var(--texto-principal);
+    color: var(--cor-fundo-secundario);
+    border-radius: 10px;
+    padding: 15px 20px;
+    /* padding: TOP RIGHT BOTTOM LEFT */
+    /* padding: (top e bottom) (right e left) */
+    border: 2px solid var(--texto-principal);
+    transition: all 0.6s;
+}
+
+.btn-outline{
+    background-color: transparent;
+    color: var(--texto-principal);
+    border-radius: 10px;
+    padding: 15px 20px;
+    border: 2px solid var(--texto-principal);
+    transition: all 0.6s;
+}
+
+.btn-outline:hover{
+    background-color: var(--texto-principal);
+    color: var(--cor-fundo-secundario);
+}
+
+.btn:hover {
+    background-color: transparent;
+    color: var(--texto-principal);
+}
+
+nav {
+    display: flex;
+    gap: 20px;
+    align-items: center;
+}
+
+.banner {
+    min-height: 80vh;
+    background-image: url(../img/sol.png);
+    background-position: bottom center;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+
+    gap: 10px;
+
+}
+
+.banner h2 {
+    color: var(--texto-principal);
+    font-size: 1.5em;
+    font-weight: 800;
+
+}
+
+.banner h3{
+    color: var(--texto-secundario);
+    font-size: 1,5em;
+    font-weight: 500;
+}
+
+
+
+.banner div{
+    margin-top: 30px;
+}
+
+.conheca-app{
+    display: flex;
+    background-color: var(--cor-fundo-secundario);
+    justify-content: center;
+    align-items: center;
+    gap: 30px;
+}
+
+.conheca-app h3{
+    color: var(--cor-principal);
+    font-weight: 500;
+    font-size: 0.8em;
+    text-transform: uppercase;
+
+}
+
+.conheca-app h1{
+    color: var(--texto-principal);
+    font-weight: 900;
+    font-size: 2em;
+
+}
+
+.conheca-app p{
+    color: var(--texto-secundario);
+    font-size: 0.8em;
+    font-weight: 200;
+}
+
+.conheca-app div{
+    max-width: 500px;
+
+}
+
+.conheca-app img{
+    max-width: 400px;
+
+}
+
+footer{
+    text-align: center;
+    padding: 20px 15px;
+
+}
+
+footer h3{
+    color: var(--texto-principal);
+    font-size: 1.2em;
+    margin-bottom: 30px;
+}
+
+.icones{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.icones p{
+    color: var(--texto-secundario);
+}
+
+@media (max-width: 768px){
+    .banner h2{
+        font-size: 2em;
+    }
+
+    .conheca-app{
+        padding: 0px 15px;
+    }
+}
+
+@media (max-width: 426px){
+
+    header{
+        flex-direction: column;
+        padding-top: 20px;
+        height: auto;
+    }
+
+    nav{
+        flex-direction: column;
+        padding-top: 30px;
+
+    }
+
+    banner{
+        text-align: center;
+    }
+
+    .banner img {
+        width: 80%;
+    }
+
+    banner h2{
+        font-size: 1.7em;
+    }
+
+    banner h3{
+        font-size: 1em;
+    }
+
+    .conheca-app{
+        flex-direction: column;
+    }
+}
+
+@media (max-width: 376px){
+
+    .icoes{
+        flex-direction: column;
+        gap: 10px;
+    }
+    
+    
+}
+
+@media (max-width: 361px){
+    .conheca-app img{
+        max-width: 80%;
+    }
+}
+
